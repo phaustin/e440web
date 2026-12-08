@@ -1,0 +1,32 @@
+{
+  "env": {
+    "CONDA_OVERRIDE_ARCHSPEC": "m4"
+  },
+  "permissions": {
+    "defaultMode": "default"
+  },
+  "enabledPlugins": {
+    "pyright-lsp@claude-plugins-official": true
+  },
+  "extraKnownMarketplaces": {
+    "eins78-marketplace": {
+      "source": {
+        "source": "github",
+        "repo": "eins78/agent-skills"
+      }
+    }
+  },
+  "sandbox": {
+    "enabled": true,
+    "autoAllowBashIfSandboxed": true,
+    "filesystem": {
+          "allowWrite": ["~/Library/Caches/rattler"]
+      },
+    "network": {
+        "allowLocalBinding": true
+    }
+  },
+  "feedbackDrafts": "notify",
+  "disableAutoMode": "disable",
+  "theme": "auto"
+}
